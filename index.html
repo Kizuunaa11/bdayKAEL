@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link Start - Project Ultha</title>
+    <!-- Google Fonts for Anime/Futuristic Vibe -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Cinzel:wght@600;700&family=Rajdhani:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Abstract Particle Background -->
+    <div id="particles"></div>
+    <div class="grid-overlay"></div>
+
+    <!-- Audio Elements (Free Placeholders from CDN) -->
+    <!-- Cinematic magical background music -->
+    <audio id="bg-music" loop>
+        <source src="https://cdn.pixabay.com/download/audio/2022/01/21/audio_310aa829c3.mp3?filename=cinematic-fairy-tale-story-main-8697.mp3" type="audio/mpeg">
+    </audio>
+    <!-- System button click sound -->
+    <audio id="click-sfx">
+        <source src="https://cdn.pixabay.com/download/audio/2021/08/04/audio_0625c1539c.mp3?filename=button-124476.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- 1. START SCREEN -->
+    <section id="start-screen" class="screen active">
+        <div class="start-content">
+            <div class="magic-circle-bg"></div>
+            <h1 class="logo-title">SYSTEM <span class="glow">INITIALIZATION</span></h1>
+            <button id="start-btn" class="magical-btn">
+                <span class="btn-text">LINK START</span>
+                <span class="btn-glitch"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- LOADING VIGNETTE SCREEN -->
+    <section id="loading-screen" class="screen">
+        <div class="loader-container">
+            <div class="spinning-runes"></div>
+            <p class="loading-text">Authenticating Master...</p>
+        </div>
+    </section>
+
+    <!-- 2. MAIN DASHBOARD -->
+    <section id="dashboard-screen" class="screen">
+        <div class="dashboard-container">
+            <div class="system-header">
+                <div class="user-profile">
+                    <div class="avatar-ring">
+                        <div class="avatar-core"></div>
+                    </div>
+                    <div class="user-status">
+                        <span class="status-indicator">ONLINE</span>
+                        <h2>Master</h2>
+                    </div>
+                </div>
+                <div class="system-stats">
+                    <span>SYNC RATE: 100%</span>
+                </div>
+            </div>
+            
+            <div class="hologram-card">
+                <div class="glitch-border"></div>
+                <div class="typing-container">
+                    <h3 id="greeting-text"></h3>
+                </div>
+                <div class="card-message fade-in-delay">
+                    <p>Welcome to the digital realm. A core memory fragment has been synchronized and is awaiting your retrieval.</p>
+                </div>
+                <div class="dashboard-actions fade-in-delay">
+                    <button class="nav-btn primary" id="start-story-btn">
+                        Commence Story <span class="arrow">▶</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. STORY MODE SECTION (Visual Novel Style) -->
+    <section id="story-screen" class="screen">
+        <div class="vn-container">
+            <!-- Simulating character or central magical core -->
+            <div class="character-focus">
+                <div class="floating-core"></div>
+            </div>
+            <div class="dialogue-box">
+                <div class="speaker-tag">System Log</div>
+                <div class="text-area">
+                    <p id="story-text"></p>
+                </div>
+                <div class="vn-controls">
+                    <button id="next-btn" class="nav-btn outline">Next <span>►</span></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SPECIAL MESSAGE SECTION -->
+    <section id="special-screen" class="screen">
+        <div class="finale-content">
+            <h1 class="finale-title animate-glow">Thank you for being my best friend.</h1>
+            <p class="finale-subtitle">No matter which universe we're in, this bond remains unbreakable.</p>
+            <div class="grand-sparkles"></div>
+            <button id="restart-btn" class="magical-btn small">
+                <span class="btn-text">RETURN</span>
+            </button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
